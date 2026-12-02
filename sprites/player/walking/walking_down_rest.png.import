@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0ej2vo8dfjr0"
-path="res://.godot/imported/unnamed1-ezgif.com-remove-background.png-4b2a70a3df71a5a4ff46be1f1c40968f.ctex"
+uid="uid://brc5lmjy1sgtq"
+path="res://.godot/imported/walking_down_rest.png-71b215f8f276c049ef54d0dbffe84cf9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/latern/unnamed1-ezgif.com-remove-background.png"
-dest_files=["res://.godot/imported/unnamed1-ezgif.com-remove-background.png-4b2a70a3df71a5a4ff46be1f1c40968f.ctex"]
+source_file="res://sprites/player/walking/walking_down_rest.png"
+dest_files=["res://.godot/imported/walking_down_rest.png-71b215f8f276c049ef54d0dbffe84cf9.ctex"]
 
 [params]
 

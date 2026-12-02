@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://ci3i7gx4jchm8"]
+
+[ext_resource type="Texture2D" path="res://sprites/latern/unnamed-ezgif.com-gif-to-sprite-converter.png" id="1_a68wx"]
+[ext_resource type="Texture2D" path="res://sprites/latern/unnamed1-ezgif.com-remove-background.png" id="2_sq0ce"]
+[ext_resource type="Texture2D" uid="uid://4gxgiwfjrlws" path="res://sprites/lantern/lantern_dark.png" id="3_oys4w"]
+[ext_resource type="Script" uid="uid://biq4wkrm0o1p1" path="res://scripts/interactables/lantern.gd" id="4_6de6t"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ba0a1"]
+atlas = ExtResource("1_a68wx")
+region = Rect2(0, 0, 60, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w7jnd"]
+atlas = ExtResource("1_a68wx")
+region = Rect2(60, 0, 60, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xj74c"]
+atlas = ExtResource("1_a68wx")
+region = Rect2(120, 0, 60, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e2c5i"]
+atlas = ExtResource("1_a68wx")
+region = Rect2(180, 0, 60, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7sls"]
+atlas = ExtResource("2_sq0ce")
+region = Rect2(0, 0, 60, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0nxb"]
+atlas = ExtResource("2_sq0ce")
+region = Rect2(60, 0, 60, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3x3cd"]
+atlas = ExtResource("2_sq0ce")
+region = Rect2(120, 0, 60, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_la5ox"]
+atlas = ExtResource("2_sq0ce")
+region = Rect2(180, 0, 60, 60)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_07orm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ba0a1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w7jnd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xj74c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e2c5i")
+}],
+"loop": 1,
+"name": &"lantern_dim",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7sls")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0nxb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3x3cd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_la5ox")
+}],
+"loop": 1,
+"name": &"lantern_full",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_oys4w")
+}],
+"loop": 1,
+"name": &"latern_dark",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gc083"]
+size = Vector2(11, 6)
+
+[node name="Lantern" type="Node2D" unique_id=1517122039]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=222407826]
+sprite_frames = SubResource("SpriteFrames_07orm")
+animation = &"lantern_full"
+script = ExtResource("4_6de6t")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2076058747]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=752037210]
+position = Vector2(3.5, 5)
+shape = SubResource("RectangleShape2D_gc083")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1568861981]
+color = Color(0.9647059, 1, 0.3137255, 1)
+energy = 0.0
+shadow_enabled = true
+texture = ExtResource("3_oys4w")
