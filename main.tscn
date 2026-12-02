@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://ct7jywktxc2rh"]
+
+[ext_resource type="Texture2D" uid="uid://d1ju38bbuvs0d" path="res://sprites/floor_tile.png" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cekpnmrcjcrn3" path="res://prefabs/player.tscn" id="1_ig7tw"]
+
+[node name="main" type="Node2D"]
+
+[node name="Floor" type="Sprite2D" parent="."]
+texture_repeat = 2
+texture = ExtResource("1_0xm2m")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1152, 648)
+
+[node name="Player" parent="." instance=ExtResource("1_ig7tw")]
+position = Vector2(132, 265)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(0, 0, 0, 0.8666667)
