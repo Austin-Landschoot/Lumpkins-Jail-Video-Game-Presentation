@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://ct7jywktxc2rh"]
+
+[ext_resource type="Texture2D" uid="uid://d1ju38bbuvs0d" path="res://images/ground/floor_tile.png" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cekpnmrcjcrn3" path="res://prefabs/player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://ci3i7gx4jchm8" path="res://prefabs/lantern.tscn" id="3_h2yge"]
+
+[node name="main" type="Node2D" unique_id=1081553696]
+
+[node name="Floor" type="Sprite2D" parent="." unique_id=864458037]
+texture_repeat = 2
+position = Vector2(-424, -49)
+texture = ExtResource("1_0xm2m")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1152, 648)
+
+[node name="Player" parent="." unique_id=432733430 instance=ExtResource("1_ig7tw")]
+position = Vector2(132, 265)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=2068170996]
+color = Color(0, 0, 0, 0.8745098)
+
+[node name="Lantern" parent="." unique_id=1517122039 instance=ExtResource("3_h2yge")]
+position = Vector2(105, 263)
+light_base_scale = 3.0
