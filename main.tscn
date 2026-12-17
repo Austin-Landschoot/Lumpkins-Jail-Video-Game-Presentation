@@ -42,6 +42,7 @@ scale = Vector2(4.4863014, 7.8076925)
 [ext_resource type="PackedScene" uid="uid://cekpnmrcjcrn3" path="res://prefabs/player.tscn" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://ci3i7gx4jchm8" path="res://prefabs/lantern.tscn" id="3_h2yge"]
 [ext_resource type="Texture2D" uid="uid://kw57niogdh7d" path="res://images/environment/walls/wooden_walls.png" id="4_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://bj21qxghdswxw" path="res://images/environment/furniture/chair.png" id="5_lquwl"]
 
 [node name="main" type="Node2D" unique_id=1081553696]
 
@@ -60,7 +61,7 @@ position = Vector2(132, 265)
 color = Color(0, 0, 0, 0.8745098)
 
 [node name="Lantern" parent="." unique_id=1517122039 instance=ExtResource("3_h2yge")]
-position = Vector2(-324, 152)
+position = Vector2(91, -44)
 light_base_scale = 3.0
 
 [node name="WoodenWalls" type="Sprite2D" parent="." unique_id=477822523]
@@ -68,10 +69,14 @@ position = Vector2(-394, 69)
 texture = ExtResource("4_1bvp3")
 
 [node name="WoodenWalls2" type="Sprite2D" parent="." unique_id=229462307]
-position = Vector2(-274, 69)
+position = Vector2(-228, 89)
 texture = ExtResource("4_1bvp3")
 
 [node name="WoodenWalls3" type="Sprite2D" parent="." unique_id=1955108577]
 position = Vector2(-334, 69)
 >>>>>>> c715bd85b1bd7c6488e19447736b2c441df3da7b
 texture = ExtResource("4_1bvp3")
+
+[node name="Chair" type="Sprite2D" parent="." unique_id=1822050498]
+position = Vector2(-275, 63)
+texture = ExtResource("5_lquwl")
