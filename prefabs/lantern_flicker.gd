@@ -1,7 +1,7 @@
 extends PointLight2D
 
-@export var base_scale := 3.0
-@export var flicker_amount := 0.25
+@export var base_scale := 6.0 # Light size
+@export var flicker_amount := 0.25 # How much the light flickers
 var fuel := 1.0  # 1.0 = full, 0.0 = out
 
 func _process(delta):

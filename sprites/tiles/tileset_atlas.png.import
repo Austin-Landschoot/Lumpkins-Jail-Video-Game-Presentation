@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpj2vy7a5uguh"
-path="res://.godot/imported/light_texture.png-ad98e2b8a6410bda3fd91d285e3e3f6d.ctex"
+uid="uid://bkxp0cvvu46o6"
+path="res://.godot/imported/tileset_atlas.png-c98349b24e634ca2fa23b416f8d8cde4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/latern/light_texture.png"
-dest_files=["res://.godot/imported/light_texture.png-ad98e2b8a6410bda3fd91d285e3e3f6d.ctex"]
+source_file="res://sprites/tiles/tileset_atlas.png"
+dest_files=["res://.godot/imported/tileset_atlas.png-c98349b24e634ca2fa23b416f8d8cde4.ctex"]
 
 [params]
 

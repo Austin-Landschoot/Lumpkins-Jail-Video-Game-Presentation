@@ -1,19 +1,37 @@
-[gd_scene load_steps=3 format=3 uid="uid://ct7jywktxc2rh"]
+[gd_scene load_steps=7 format=3 uid="uid://ct7jywktxc2rh"]
 
-[ext_resource type="Texture2D" uid="uid://d1ju38bbuvs0d" path="res://sprites/floor_tile.png" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://cekpnmrcjcrn3" path="res://prefabs/player.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://souhw36w5rn4" path="res://scripts/level_loader.gd" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://bkxp0cvvu46o6" path="res://sprites/tiles/tileset_atlas.png" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://cmtw1ehvchl7j" path="res://images/Trees.png" id="4_1bvp3"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
+texture = ExtResource("2_h2yge")
+texture_region_size = Vector2i(60, 60)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_lquwl"]
+tile_size = Vector2i(60, 60)
+sources/0 = SubResource("TileSetAtlasSource_1bvp3")
 
 [node name="main" type="Node2D"]
 
-[node name="Floor" type="Sprite2D" parent="."]
-texture_repeat = 2
-texture = ExtResource("1_0xm2m")
-centered = false
-region_enabled = true
-region_rect = Rect2(0, 0, 1152, 648)
+[node name="Level" type="Node2D" parent="."]
+script = ExtResource("2_0xm2m")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Level"]
+tile_set = SubResource("TileSet_lquwl")
 
 [node name="Player" parent="." instance=ExtResource("1_ig7tw")]
 position = Vector2(132, 265)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="."]
 color = Color(0, 0, 0, 0.8666667)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(703, 734)
+scale = Vector2(4.4863014, 7.8076925)
+texture = ExtResource("4_1bvp3")

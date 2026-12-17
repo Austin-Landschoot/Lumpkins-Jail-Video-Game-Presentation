@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://cekpnmrcjcrn3"]
+[gd_scene load_steps=24 format=3 uid="uid://cekpnmrcjcrn3"]
 
 [ext_resource type="Script" uid="uid://ds1v2g7ckytk5" path="res://scripts/player.gd" id="1_ioskq"]
 [ext_resource type="Texture2D" uid="uid://csdww62ykqspg" path="res://sprites/player/walking/walking_down.png" id="2_ht1c8"]
@@ -6,8 +6,9 @@
 [ext_resource type="Texture2D" uid="uid://dfxyquiq2i6h1" path="res://sprites/player/walking/walking_right.png" id="4_u51tk"]
 [ext_resource type="Texture2D" uid="uid://cjdvgkpks4ph8" path="res://sprites/player/walking/walking_up.png" id="5_kbsxf"]
 [ext_resource type="Texture2D" uid="uid://b41edab6efmof" path="res://sprites/latern/unnamed-ezgif.com-gif-to-sprite-converter.png" id="6_g2jcq"]
-[ext_resource type="Texture2D" uid="uid://cpj2vy7a5uguh" path="res://sprites/latern/light_texture.png" id="7_kbsxf"]
+[ext_resource type="Texture2D" uid="uid://cpj2vy7a5uguh" path="res://images/light_texture.png" id="7_kbsxf"]
 [ext_resource type="Script" uid="uid://b2s71a2htqmhl" path="res://prefabs/lantern_flicker.gd" id="7_u51tk"]
+[ext_resource type="Script" uid="uid://dxtmmah521w4c" path="res://prefabs/camera_2d.gd" id="9_rgeog"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rgeog"]
 atlas = ExtResource("2_ht1c8")
@@ -139,6 +140,8 @@ script = ExtResource("1_ioskq")
 position = Vector2(-9, 8)
 scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_f2e50")
+autoplay = "default"
+frame_progress = 0.24755172
 
 [node name="LanternLight" type="PointLight2D" parent="AnimatedSprite2D/LanternAnimation"]
 position = Vector2(3.333332, -3.3333282)
@@ -150,7 +153,9 @@ texture = ExtResource("7_kbsxf")
 texture_scale = 2.0
 script = ExtResource("7_u51tk")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="AnimatedSprite2D"]
+position = Vector2(1, 1)
+script = ExtResource("9_rgeog")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
 position = Vector2(-1.1920929e-07, -1.2843771)
