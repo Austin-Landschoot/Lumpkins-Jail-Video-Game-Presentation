@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpj2vy7a5uguh"
-path="res://.godot/imported/light_texture.png-ad98e2b8a6410bda3fd91d285e3e3f6d.ctex"
+uid="uid://dcyai0uwnfa52"
+path="res://.godot/imported/lamp_table.png-8b706d3ecea04633f36a32f7c416fb42.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/latern/light_texture.png"
-dest_files=["res://.godot/imported/light_texture.png-ad98e2b8a6410bda3fd91d285e3e3f6d.ctex"]
+source_file="res://images/environment/furniture/lamp_table.png"
+dest_files=["res://.godot/imported/lamp_table.png-8b706d3ecea04633f36a32f7c416fb42.ctex"]
 
 [params]
 

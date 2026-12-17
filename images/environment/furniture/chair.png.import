@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1ju38bbuvs0d"
-path="res://.godot/imported/floor_tile.png-0a71cfb5180fec4d0e086a9d82afb9af.ctex"
+uid="uid://bj21qxghdswxw"
+path="res://.godot/imported/chair.png-1bb941fcbc259868b85d0cddc0d92a72.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/ground/floor_tile.png"
-dest_files=["res://.godot/imported/floor_tile.png-0a71cfb5180fec4d0e086a9d82afb9af.ctex"]
+source_file="res://images/environment/furniture/chair.png"
+dest_files=["res://.godot/imported/chair.png-1bb941fcbc259868b85d0cddc0d92a72.ctex"]
 
 [params]
 

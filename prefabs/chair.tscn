@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ci4jk1vks3st8"]
+
+[ext_resource type="Texture2D" uid="uid://bj21qxghdswxw" path="res://images/environment/furniture/chair.png" id="1_q2fre"]
+
+[node name="Chair" type="Sprite2D" unique_id=492663075]
+position = Vector2(-1, 0)
+texture = ExtResource("1_q2fre")

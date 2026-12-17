@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://bbhskuue7uty5"]
+
+[ext_resource type="Texture2D" uid="uid://dkuhu2jyrfskd" path="res://sprites/glint.png" id="1_y1spw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ijp6"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(0, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkhg0"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(20, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwqmc"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(40, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hp7rn"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(60, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sjy17"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(80, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1eedp"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(100, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3n11t"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(120, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6cy8e"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(140, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l11mi"]
+atlas = ExtResource("1_y1spw")
+region = Rect2(160, 0, 20, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gc083"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ijp6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nkhg0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwqmc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hp7rn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sjy17")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1eedp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3n11t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6cy8e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l11mi")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Glint" type="AnimatedSprite2D" unique_id=1954291379]
+sprite_frames = SubResource("SpriteFrames_gc083")
+frame_progress = 0.07063595

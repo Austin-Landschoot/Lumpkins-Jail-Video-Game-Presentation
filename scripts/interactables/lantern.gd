@@ -5,7 +5,7 @@ extends Node2D
 
 @export var light_base_scale := 3.0
 @export var light_flicker_amount := 0.1
-@export var fuel_loss_delay := 2
+@export var fuel_loss_delay := 20
 @export var fuel_loss_amount := 0.05
 var fuel := 1.0  # 1.0 = full, 0.0 = out
 

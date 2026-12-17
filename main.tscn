@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://ct7jywktxc2rh"]
 
-[ext_resource type="Texture2D" uid="uid://d1ju38bbuvs0d" path="res://images/ground/floor_tile.png" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://bbxihcw6j4pic" path="res://images/environment/wooden_floor.png" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://cekpnmrcjcrn3" path="res://prefabs/player.tscn" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://ci3i7gx4jchm8" path="res://prefabs/lantern.tscn" id="3_h2yge"]
+[ext_resource type="Texture2D" uid="uid://kw57niogdh7d" path="res://images/environment/walls/wooden_walls.png" id="4_1bvp3"]
 
 [node name="main" type="Node2D" unique_id=1081553696]
 
@@ -21,5 +22,17 @@ position = Vector2(132, 265)
 color = Color(0, 0, 0, 0.8745098)
 
 [node name="Lantern" parent="." unique_id=1517122039 instance=ExtResource("3_h2yge")]
-position = Vector2(105, 263)
+position = Vector2(-324, 152)
 light_base_scale = 3.0
+
+[node name="WoodenWalls" type="Sprite2D" parent="." unique_id=477822523]
+position = Vector2(-394, 69)
+texture = ExtResource("4_1bvp3")
+
+[node name="WoodenWalls2" type="Sprite2D" parent="." unique_id=229462307]
+position = Vector2(-274, 69)
+texture = ExtResource("4_1bvp3")
+
+[node name="WoodenWalls3" type="Sprite2D" parent="." unique_id=1955108577]
+position = Vector2(-334, 69)
+texture = ExtResource("4_1bvp3")
