@@ -12,13 +12,17 @@ config_version=5
 
 config/name="Lumpkins-Jail-Video-Game-Presentation"
 run/main_scene="uid://ct7jywktxc2rh"
+<<<<<<< HEAD
 config/features=PackedStringArray("4.5", "Forward Plus")
+=======
+config/features=PackedStringArray("4.7", "Forward Plus")
+>>>>>>> c715bd85b1bd7c6488e19447736b2c441df3da7b
 config/icon="res://icon.svg"
+<<<<<<<HEADconfig/features=PackedStringArray("4.7", "Forward Plus")
 
 [display]
 
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [editor]
 
@@ -58,4 +62,6 @@ down={
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
+2d/snap/snap_2d_vertices_to_pixel=true

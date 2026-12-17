@@ -1,0 +1,8 @@
+[gd_scene load_steps=0 format=3 uid="uid://dc48aouf0alvw"]
+
+[node name="CutsceneContainer" type="Node2D" unique_id=1887801773]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=895559110]
+offset_right = 1149.0
+offset_bottom = 226.0
+color = Color(0.07058824, 0.07058824, 0.07058824, 1)

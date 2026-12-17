@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ds1v2g7ckytk5" path="res://scripts/player.gd" id="1_ioskq"]
 [ext_resource type="Texture2D" uid="uid://csdww62ykqspg" path="res://sprites/player/walking/walking_down.png" id="2_ht1c8"]
 [ext_resource type="Texture2D" uid="uid://ca5bstrjh5jsi" path="res://sprites/player/walking/walking_left.png" id="3_g2jcq"]
+[ext_resource type="Texture2D" uid="uid://brc5lmjy1sgtq" path="res://sprites/player/walking/walking_down_rest.png" id="3_u51tk"]
 [ext_resource type="Texture2D" uid="uid://dfxyquiq2i6h1" path="res://sprites/player/walking/walking_right.png" id="4_u51tk"]
 [ext_resource type="Texture2D" uid="uid://cjdvgkpks4ph8" path="res://sprites/player/walking/walking_up.png" id="5_kbsxf"]
 [ext_resource type="Texture2D" uid="uid://b41edab6efmof" path="res://sprites/latern/unnamed-ezgif.com-gif-to-sprite-converter.png" id="6_g2jcq"]
@@ -58,6 +59,14 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("3_u51tk")
+}],
+"loop": 1,
+"name": &"walking_down_rest",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_8rb0w")
 }, {
 "duration": 1.0,
@@ -90,6 +99,7 @@ animations = [{
 "speed": 5.0
 }]
 
+<<<<<<< HEAD
 [sub_resource type="AtlasTexture" id="AtlasTexture_u51tk"]
 atlas = ExtResource("6_g2jcq")
 region = Rect2(0, 0, 60, 60)
@@ -130,12 +140,23 @@ animations = [{
 script = ExtResource("1_ioskq")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-position = Vector2(-1, -1)
-sprite_frames = SubResource("SpriteFrames_07orm")
-animation = &"walking_horizontal_animated_f"
-frame_progress = 0.66937673
+=======
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_07orm"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1046075816]
+top_level = true
+z_index = 1
+z_as_relative = false
 script = ExtResource("1_ioskq")
 
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=410953564]
+>>>>>>> c715bd85b1bd7c6488e19447736b2c441df3da7b
+position = Vector2(-1, -1)
+rotation = 6.2831855
+sprite_frames = SubResource("SpriteFrames_07orm")
+animation = &"walking_down_rest"
+
+<<<<<<< HEAD
 [node name="LanternAnimation" type="AnimatedSprite2D" parent="AnimatedSprite2D"]
 position = Vector2(-9, 8)
 scale = Vector2(0.6, 0.6)
@@ -158,7 +179,31 @@ position = Vector2(1, 1)
 script = ExtResource("9_rgeog")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+=======
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1288960133]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Camera2D" unique_id=493500922]
+follow_viewport_enabled = true
+
+[node name="ColorRect" type="ColorRect" parent="Camera2D/CanvasLayer" unique_id=1300313453]
+visible = false
+z_index = -7
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -579.0
+offset_top = -322.0
+offset_right = -579.0
+offset_bottom = -322.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_position = Vector2(80, 0)
+offset_transform_rotation = 1.5707964
+color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+
+[node name="CollisionPolygon2D" type="CollisionShape2D" parent="." unique_id=440858416]
+>>>>>>> c715bd85b1bd7c6488e19447736b2c441df3da7b
 position = Vector2(-1.1920929e-07, -1.2843771)
 scale = Vector2(0.99999994, 1.0468751)
-build_mode = 1
-polygon = PackedVector2Array(8, 25, 1, 25, 1, 17, 5, 17, 5, 22, 5, 23, 9, 23, 9, 25)
+shape = SubResource("WorldBoundaryShape2D_07orm")
+one_way_collision = true
