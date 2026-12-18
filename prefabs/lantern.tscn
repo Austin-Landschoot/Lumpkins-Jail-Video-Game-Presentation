@@ -88,7 +88,6 @@ size = Vector2(11, 6)
 
 [node name="Lantern" type="Node2D" unique_id=1517122039]
 script = ExtResource("4_6de6t")
-light_base_scale = 0.0
 light_flicker_amount = 0.08
 fuel_loss_delay = 5
 

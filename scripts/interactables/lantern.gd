@@ -47,3 +47,7 @@ func _sync_animation(f: float) -> void:
 
 	lantern_sprite.play(target)
 	lantern_sprite.frame = int(round(t * float(new_count - 1)))
+
+# Connected in lantern.tscn (Area2D.input_event). Placeholder until relighting is built.
+func _on_lantern_input_event(_viewport: Node, _event: InputEvent, _shape_idx: int) -> void:
+	pass

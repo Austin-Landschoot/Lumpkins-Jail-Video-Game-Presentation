@@ -1,10 +1,8 @@
-<<<<<<< HEAD
-[gd_scene load_steps=7 format=3 uid="uid://ct7jywktxc2rh"]
+[gd_scene load_steps=6 format=3 uid="uid://ct7jywktxc2rh"]
 
 [ext_resource type="PackedScene" uid="uid://cekpnmrcjcrn3" path="res://prefabs/player.tscn" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://souhw36w5rn4" path="res://scripts/level_loader.gd" id="2_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://bkxp0cvvu46o6" path="res://sprites/tiles/tileset_atlas.png" id="2_h2yge"]
-[ext_resource type="Texture2D" uid="uid://cmtw1ehvchl7j" path="res://images/Trees.png" id="4_1bvp3"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
 texture = ExtResource("2_h2yge")
@@ -27,56 +25,7 @@ script = ExtResource("2_0xm2m")
 tile_set = SubResource("TileSet_lquwl")
 
 [node name="Player" parent="." instance=ExtResource("1_ig7tw")]
-position = Vector2(132, 265)
+position = Vector2(434, 583)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="."]
-color = Color(0, 0, 0, 0.8666667)
-
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(703, 734)
-scale = Vector2(4.4863014, 7.8076925)
-=======
-[gd_scene format=3 uid="uid://ct7jywktxc2rh"]
-
-[ext_resource type="Texture2D" uid="uid://bbxihcw6j4pic" path="res://images/environment/wooden_floor.png" id="1_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://cekpnmrcjcrn3" path="res://prefabs/player.tscn" id="1_ig7tw"]
-[ext_resource type="PackedScene" uid="uid://ci3i7gx4jchm8" path="res://prefabs/lantern.tscn" id="3_h2yge"]
-[ext_resource type="Texture2D" uid="uid://kw57niogdh7d" path="res://images/environment/walls/wooden_walls.png" id="4_1bvp3"]
-[ext_resource type="Texture2D" uid="uid://bj21qxghdswxw" path="res://images/environment/furniture/chair.png" id="5_lquwl"]
-
-[node name="main" type="Node2D" unique_id=1081553696]
-
-[node name="Floor" type="Sprite2D" parent="." unique_id=864458037]
-texture_repeat = 2
-position = Vector2(-424, -49)
-texture = ExtResource("1_0xm2m")
-centered = false
-region_enabled = true
-region_rect = Rect2(0, 0, 1152, 648)
-
-[node name="Player" parent="." unique_id=432733430 instance=ExtResource("1_ig7tw")]
-position = Vector2(132, 265)
-
-[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=2068170996]
-color = Color(0, 0, 0, 0.8745098)
-
-[node name="Lantern" parent="." unique_id=1517122039 instance=ExtResource("3_h2yge")]
-position = Vector2(91, -44)
-light_base_scale = 3.0
-
-[node name="WoodenWalls" type="Sprite2D" parent="." unique_id=477822523]
-position = Vector2(-394, 69)
-texture = ExtResource("4_1bvp3")
-
-[node name="WoodenWalls2" type="Sprite2D" parent="." unique_id=229462307]
-position = Vector2(-228, 89)
-texture = ExtResource("4_1bvp3")
-
-[node name="WoodenWalls3" type="Sprite2D" parent="." unique_id=1955108577]
-position = Vector2(-334, 69)
->>>>>>> c715bd85b1bd7c6488e19447736b2c441df3da7b
-texture = ExtResource("4_1bvp3")
-
-[node name="Chair" type="Sprite2D" parent="." unique_id=1822050498]
-position = Vector2(-275, 63)
-texture = ExtResource("5_lquwl")
+color = Color(0.06, 0.06, 0.1, 1)
